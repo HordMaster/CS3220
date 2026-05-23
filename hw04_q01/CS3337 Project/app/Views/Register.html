@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <title>Register</title>
+    </head>
+
+    <body>
+        <h1>Register</h1>
+
+        <form action="Process-Register.php" method="post" novalidate>
+                <div>
+                    <input type="text" id="Fname" name="Fname" placeholder="First Name">
+                </div>
+    
+                <div>
+                    <input type="text" id="Lname" name="Lname" placeholder="Last Name">
+                </div>
+    
+                <div>
+                    <input type="email" id="email" name="email" placeholder="Email Address">
+                </div>
+    
+                <div>
+                    <input type="password" id="password" name="password" placeholder="Password">
+                </div>
+    
+                <div>
+                    <input type="password" id="password_confirmation" name="password_confirmation" placeholder="Confirm Password">
+                </div>
+    
+                <div>
+                    <button>Register</button>
+                </div>
+            </form>
+
+            <form action="Login.php" method="get">
+                <div>
+                    <button>Login</button>
+                </div>
+            </form>
+
+            <a href="Product_View.php">Database Tables</a>
+
+    </body>
+</html>
